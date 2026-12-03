@@ -106,3 +106,180 @@
         transition: none;
     }
 }
+
+/* =========================
+   STRIKES DATA VISUALIZATION
+   ========================= */
+
+#strikes-chart {
+    background: #f8f5ed;
+    border: 1px solid #e0d7ca;
+    border-radius: 12px;
+    padding: 24px;
+    margin: 25px 0;
+}
+
+.strikes-stat {
+    border-bottom: 1px solid #ddd5c7;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.stat-number {
+    display: block;
+    color: #a93e17;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -3px;
+}
+
+.strikes-stat p {
+    color: #51483e;
+    font-size: 1rem;
+    max-width: 450px;
+    margin: 12px 0 0;
+}
+
+#strikes-chart h3 {
+    color: #282522;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Annual and cumulative buttons */
+
+.chart-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.chart-controls button {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #a93e17;
+    background: transparent;
+    color: #a93e17;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.chart-controls button:hover {
+    background: #f0ded2;
+}
+
+.chart-controls button.selected {
+    background: #a93e17;
+    color: white;
+}
+
+/* Visualization */
+
+#strikes-vis {
+    width: 100%;
+}
+
+#strikes-vis svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.strike-bar {
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.strike-bar:focus-visible {
+    outline: none;
+    stroke: #282522;
+    stroke-width: 3px;
+}
+
+.strike-label {
+    font-size: 19px;
+    font-weight: 700;
+    fill: #a93e17;
+    pointer-events: none;
+}
+
+/* Axes and gridlines */
+
+.strikes-axis text {
+    font-size: 15px;
+    fill: #51483e;
+}
+
+.strikes-axis path,
+.strikes-axis line {
+    stroke: #bcb1a5;
+}
+
+.strikes-grid line {
+    stroke: #d8cfc4;
+    stroke-dasharray: 4 4;
+}
+
+.strikes-grid path {
+    display: none;
+}
+
+/* Tooltip */
+
+#strikes-tooltip {
+    background: #efe5da;
+    border-left: 4px solid #a93e17;
+    border-radius: 4px;
+    padding: 15px;
+    min-height: 80px;
+    color: #51483e;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+#strikes-tooltip strong {
+    color: #a93e17;
+    font-size: 1.1rem;
+}
+
+/* Source information */
+
+.chart-source {
+    font-size: 0.75rem;
+    color: #70675e;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.chart-source a {
+    color: #a93e17;
+    text-decoration: underline;
+}
+
+/* Give the visualization more space */
+
+#strikes .detail-grid {
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 700px) {
+
+    #strikes .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #strikes-chart {
+        padding: 15px;
+    }
+
+    .chart-controls button {
+        font-size: 0.8rem;
+        padding: 10px;
+    }
+}
+
