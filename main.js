@@ -1,7 +1,35 @@
 // These are topic summaries and research prompts, not verified event-level datasets.
 // Add reviewed facts, dates and source URLs before public release.
 const topics = [
-  {id:'deportation',number:'01',title:'Deportation',color:'#426e34',intro:'Explore the relationship between military service, immigration enforcement and citizenship.',items:[['Citizenship','How does military service relate to the civilian naturalization process? What requirements and limitations should applicants understand?'],['Detention','Explore the use of military facilities in immigration detention.'],['Military families','Examine how immigration enforcement can affect veterans and military families.']]},
+  
+{
+    id: 'deportation',
+    number: '01',
+    title: 'Deportation',
+    color: '#426e34',
+
+    intro: 'Explore the relationship between military service, immigration enforcement, and citizenship.',
+
+    items: [
+        [
+            'Citizenship',
+            'Military service can provide an expedited pathway to citizenship for eligible individuals, but enlistment does not automatically guarantee citizenship.'
+        ],
+        [
+            'Military flights',
+            'Our research examines how military aircraft and personnel have been involved in deportation operations.'
+        ],
+        [
+            'Fort Bliss',
+            'Explore the use of military facilities for immigration detention and the concerns surrounding detention conditions.'
+        ],
+        [
+            'Military families',
+            'Examine how immigration enforcement can affect veterans, active-duty service members, and their families.'
+        ]
+    ]
+},
+,
   {
     id: 'seizures',
     number: '02',
