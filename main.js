@@ -2,7 +2,29 @@
 // Add reviewed facts, dates and source URLs before public release.
 const topics = [
   {id:'deportation',number:'01',title:'Deportation',color:'#426e34',intro:'Explore the relationship between military service, immigration enforcement and citizenship.',items:[['Citizenship','How does military service relate to the civilian naturalization process? What requirements and limitations should applicants understand?'],['Detention','Explore the use of military facilities in immigration detention.'],['Military families','Examine how immigration enforcement can affect veterans and military families.']]},
-  {id:'seizures',number:'02',title:'Seizures',color:'#315a92',intro:'Explore the relationship between military force, territorial control and natural resources.',items:[['Panama','Examine the historical context of U.S. military intervention in Panama.'],['Venezuela','Explore reporting about U.S. policy, military activity and oil resources.'],['Resources','Consider how economic and strategic interests relate to military policy.']]},
+  {
+    id: 'seizures',
+    number: '02',
+    title: 'Seizures',
+    color: '#315a92',
+
+    intro: 'Explore the relationship between military force, territorial control, and natural resources.',
+
+    items: [
+        [
+            'Panama',
+            'In December 1989, the United States launched Operation Just Cause in Panama. Explore the historical relationship between U.S. military intervention, Panamanian sovereignty, and the strategic importance of the Panama Canal.'
+        ],
+        [
+            'Venezuela',
+            'Explore the events discussed in our research concerning Venezuela, U.S. military activity, oil exports, and the relationship between natural resources and foreign policy.'
+        ],
+        [
+            'Resources',
+            'How do economic and strategic interests influence military decisions? Consider the relationship between military service, natural resources, and national sovereignty.'
+        ]
+    ]
+},,
   {id:'strikes',number:'03',title:'Strikes',color:'#a93e17',intro:'Learn about air operations overseas and their effects on civilian communities.',items:[['Somalia','Explore documented air operations and their humanitarian consequences.'],['Yemen','Examine reporting on military operations and civilian impacts.'],['Evidence','Compare sources, definitions and estimates before drawing conclusions from strike data.']]},
   {id:'invasions',number:'04',title:'U.S. Invasions',color:'#74368c',intro:'Explore domestic military deployments and the legal questions surrounding them.',items:[['Los Angeles','Research the 2025 military deployment and related legal proceedings.'],['Portland','Explore proposed deployments and legal challenges.'],['Chicago','Examine reporting on deployment plans and legal disputes.']]}
 ];

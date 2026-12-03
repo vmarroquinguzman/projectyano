@@ -283,3 +283,198 @@
     }
 }
 
+/* =========================
+   SEIZURES WORLD MAP
+   ========================= */
+
+#seizures-map {
+    background: #edf1f6;
+    border: 1px solid #d1dbe7;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+    overflow: hidden;
+}
+
+/* Map heading */
+
+.world-map-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.world-map-header h3 {
+    color: #243b56;
+    font-size: 1.2rem;
+    margin: 0 0 8px;
+}
+
+.world-map-header p {
+    color: #617083;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+/* Reset button */
+
+#reset-world-map {
+    background: white;
+    color: #315a92;
+    border: 1px solid #315a92;
+    border-radius: 6px;
+    padding: 9px 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+#reset-world-map:hover {
+    background: #315a92;
+    color: white;
+}
+
+/* Map */
+
+#world-vis {
+    width: 100%;
+    background: #e0e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#world-vis svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Countries */
+
+.world-country {
+    fill: #c3cdd6;
+    stroke: #f4f7fa;
+    stroke-width: 0.6px;
+    vector-effect: non-scaling-stroke;
+}
+
+.featured-country {
+    fill: #6086b6;
+    cursor: pointer;
+    transition: fill 0.25s ease;
+}
+
+.featured-country:hover,
+.selected-country {
+    fill: #214675;
+}
+
+/* Country markers */
+
+.world-marker {
+    cursor: pointer;
+    outline: none;
+}
+
+.world-marker-halo {
+    fill: #315a92;
+    opacity: 0.2;
+    transition: opacity 0.25s ease;
+}
+
+.world-marker-dot {
+    fill: #315a92;
+    stroke: white;
+    stroke-width: 1.5px;
+}
+
+.world-marker-label {
+    fill: #233e60;
+    font-family: Inter, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+
+    paint-order: stroke;
+    stroke: #edf1f6;
+    stroke-width: 4px;
+    stroke-linejoin: round;
+}
+
+.world-marker:hover .world-marker-halo,
+.world-marker:focus-visible .world-marker-halo,
+.world-marker.active .world-marker-halo {
+    opacity: 0.55;
+}
+
+.world-marker.active .world-marker-dot {
+    fill: #18385e;
+    r: 8;
+}
+
+.world-marker.active .world-marker-label {
+    font-weight: 800;
+}
+
+/* Legend */
+
+.world-map-legend {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 15px;
+    color: #617083;
+    font-size: 0.8rem;
+}
+
+.world-legend-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background: #315a92;
+    border-radius: 50%;
+}
+
+/* Information panel */
+
+#seizures .panel {
+    background: #edf1f6;
+    border-radius: 0 8px 8px 0;
+    padding: 18px;
+    min-height: 140px;
+}
+
+#seizures .panel h4 {
+    color: #315a92;
+    font-size: 1.2rem;
+}
+
+#seizures .detail-grid {
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+    #seizures .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #seizures-map {
+        padding: 12px;
+    }
+
+    .world-map-header {
+        flex-direction: column;
+    }
+
+    .world-marker-label {
+        font-size: 21px;
+    }
+}
+
