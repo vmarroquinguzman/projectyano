@@ -29,7 +29,6 @@ const topics = [
         ]
     ]
 },
-,
   {
     id: 'seizures',
     number: '02',
@@ -52,7 +51,7 @@ const topics = [
             'How do economic and strategic interests influence military decisions? Consider the relationship between military service, natural resources, and national sovereignty.'
         ]
     ]
-},,
+},
   {id:'strikes',number:'03',title:'Strikes',color:'#a93e17',intro:'Learn about air operations overseas and their effects on civilian communities.',items:[['Somalia','Explore documented air operations and their humanitarian consequences.'],['Yemen','Examine reporting on military operations and civilian impacts.'],['Evidence','Compare sources, definitions and estimates before drawing conclusions from strike data.']]},
   {id:'invasions',number:'04',title:'U.S. Invasions',color:'#74368c',intro:'Explore domestic military deployments and the legal questions surrounding them.',items: [
     [
