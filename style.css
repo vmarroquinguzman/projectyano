@@ -1690,3 +1690,243 @@
     }
 }
 
+
+/* =================================
+   EDUCATIONAL VIDEO PLAYERS
+   ================================= */
+
+.educational-video {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+}
+
+.video-eyebrow {
+    color: var(--accent, #b91e2d);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    background: #202020;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #00000018;
+}
+
+.video-frame video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #202020;
+}
+
+.video-frame video[hidden],
+.video-fallback[hidden] {
+    display: none;
+}
+
+/* Video placeholder */
+
+.video-fallback {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        var(--accent, #b91e2d),
+        #202020 85%
+    );
+
+    color: #f8f5ed;
+}
+
+.video-brand {
+    position: absolute;
+    top: 25px;
+
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.video-play-symbol {
+    display: grid;
+    place-items: center;
+
+    width: 75px;
+    height: 75px;
+
+    border: 2px solid #f8f5ed;
+    border-radius: 50%;
+
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+.video-fallback h3 {
+    color: #f8f5ed;
+    font-size: 1.8rem;
+    margin: 0 0 12px;
+}
+
+.video-fallback p {
+    color: #ddd5cb;
+    font-size: 0.85rem;
+}
+
+/* Video description */
+
+.video-description {
+    padding: 18px 0;
+}
+
+.video-description h3 {
+    color: var(--accent, #b91e2d);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.video-description p {
+    color: #625e58;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+/* Expandable transcript */
+
+.video-transcript {
+    background: #ffffff;
+    border: 1px solid #ddd5c7;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.video-transcript summary {
+    padding: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent, #b91e2d);
+    cursor: pointer;
+}
+
+.transcript-content {
+    color: #45413d;
+    font-size: 0.85rem;
+    line-height: 1.8;
+
+    padding: 15px;
+
+    border-top: 1px solid #ddd5c7;
+
+    white-space: pre-wrap;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+    .educational-video {
+        max-width: 300px;
+        margin-top: 25px;
+    }
+
+}
+
+/* =================================
+   EXPANDABLE RESEARCH SOURCES
+   ================================= */
+
+.research-details {
+    background: #ffffff;
+    border: 1px solid #ddd5c7;
+    border-radius: 10px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+.research-details summary {
+    position: relative;
+
+    padding: 18px 20px;
+
+    color: var(--accent, #b91e2d);
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.source-count {
+    display: inline-block;
+
+    padding: 3px 9px;
+    margin-left: 10px;
+
+    background: #f0ebe2;
+    color: #625e58;
+
+    border-radius: 20px;
+    font-size: 0.7rem;
+}
+
+.research-content {
+    padding: 20px;
+    border-top: 1px solid #ddd5c7;
+}
+
+.research-intro {
+    color: #625e58;
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.research-source {
+    padding: 20px 0;
+    border-top: 1px solid #e5dfd5;
+}
+
+.source-organization {
+    color: var(--accent, #b91e2d);
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.research-source h4 {
+    color: #202020;
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+.research-source p {
+    color: #625e58;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.research-source a {
+    color: var(--accent, #b91e2d);
+    text-decoration: underline;
+    font-size: 0.8rem;
+    font-weight: 600;
+}

@@ -54,7 +54,20 @@ const topics = [
     ]
 },,
   {id:'strikes',number:'03',title:'Strikes',color:'#a93e17',intro:'Learn about air operations overseas and their effects on civilian communities.',items:[['Somalia','Explore documented air operations and their humanitarian consequences.'],['Yemen','Examine reporting on military operations and civilian impacts.'],['Evidence','Compare sources, definitions and estimates before drawing conclusions from strike data.']]},
-  {id:'invasions',number:'04',title:'U.S. Invasions',color:'#74368c',intro:'Explore domestic military deployments and the legal questions surrounding them.',items:[['Los Angeles','Research the 2025 military deployment and related legal proceedings.'],['Portland','Explore proposed deployments and legal challenges.'],['Chicago','Examine reporting on deployment plans and legal disputes.']]}
+  {id:'invasions',number:'04',title:'U.S. Invasions',color:'#74368c',intro:'Explore domestic military deployments and the legal questions surrounding them.',items: [
+    [
+        'Los Angeles',
+        'In June 2025, the Trump administration deployed National Guard troops to Los Angeles amid protests related to immigration enforcement. The deployment prompted legal challenges and debate over the military’s role in civilian law enforcement.'
+    ],
+    [
+        'Portland',
+        'In September 2025, the administration announced plans to deploy National Guard troops to Portland. Federal court proceedings challenged the authority and justification for the deployment.'
+    ],
+    [
+        'Chicago',
+        'In 2025, plans to use National Guard troops in Chicago faced legal challenges concerning federal authority and the military’s involvement in domestic law enforcement.'
+    ]
+]}
 ];
 const root = document.querySelector('#topic-sections');
 for (const topic of topics) {
