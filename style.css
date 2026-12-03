@@ -1203,3 +1203,357 @@
     }
 }
 
+/* =================================
+   INTERACTIVE RESOURCE FINDER
+   ================================= */
+
+#resources {
+    background: #f8f5ed;
+    color: #202020;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.resource-heading {
+    max-width: 850px;
+    margin-bottom: 45px;
+}
+
+.resource-heading .eyebrow {
+    color: #b91e2d;
+}
+
+.resource-heading h2 {
+    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    line-height: 1.05;
+    color: #202020;
+    margin: 15px 0 25px;
+}
+
+.resource-heading .lead {
+    color: #57534e;
+    max-width: 700px;
+    line-height: 1.8;
+}
+
+
+/* Resource finder container */
+
+.resource-finder {
+    background: #f0ebe2;
+    border: 1px solid #ded6c9;
+    border-radius: 15px;
+    padding: 35px;
+}
+
+.resource-finder > h3 {
+    color: #202020;
+    font-size: 1.6rem;
+    margin: 0 0 12px;
+}
+
+.filter-instructions {
+    color: #625e58;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+
+/* Filter buttons */
+
+.resource-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.filter-btn {
+    background: #ffffff;
+    color: #34312e;
+
+    border: 1px solid #d6cfc3;
+    border-radius: 30px;
+
+    padding: 12px 20px;
+
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.filter-btn:hover {
+    border-color: #b91e2d;
+    color: #b91e2d;
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: #b91e2d;
+    border-color: #b91e2d;
+    color: #ffffff;
+}
+
+.filter-btn:focus-visible,
+.career-link:focus-visible,
+.directory-button:focus-visible {
+    outline: 3px solid #315a92;
+    outline-offset: 4px;
+}
+
+#resource-count {
+    color: #716b62;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+}
+
+
+/* Resource grid */
+
+#resource-results {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* Resource cards */
+
+.career-card {
+    display: flex;
+    flex-direction: column;
+
+    background: #ffffff;
+    border: 1px solid #ddd5c7;
+    border-radius: 12px;
+
+    padding: 25px;
+
+    animation: resourceFade 0.4s ease both;
+
+    transition:
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #00000010;
+}
+
+.career-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.career-icon {
+    display: grid;
+    place-items: center;
+
+    width: 55px;
+    height: 55px;
+
+    background: #f8e6e6;
+    border-radius: 10px;
+
+    font-size: 1.6rem;
+}
+
+.career-location {
+    color: #777069;
+    font-size: 0.7rem;
+    text-align: right;
+}
+
+.career-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.career-tag {
+    background: #f8f0ed;
+    color: #9c2630;
+    font-size: 0.68rem;
+    font-weight: 600;
+    padding: 5px 8px;
+    border-radius: 4px;
+}
+
+.career-card h3 {
+    color: #202020;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    margin: 0 0 15px;
+}
+
+.career-card p {
+    color: #5f5a54;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin: 0 0 25px;
+}
+
+.career-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: auto;
+    padding-top: 15px;
+
+    border-top: 1px solid #e5dfd5;
+
+    color: #b91e2d;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.career-link span {
+    transition: transform 0.2s ease;
+}
+
+.career-link:hover span {
+    transform: translate(3px, -3px);
+}
+
+.resource-note {
+    font-size: 0.78rem;
+    color: #716b62;
+    line-height: 1.6;
+    margin: 25px 0 0;
+}
+
+
+/* Main Project YANO directory banner */
+
+.resource-directory {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+
+    background: #252525;
+    color: #f8f5ed;
+
+    margin-top: 40px;
+    padding: 45px;
+    border-radius: 12px;
+}
+
+.resource-directory .eyebrow {
+    color: #ff8585;
+}
+
+.resource-directory h3 {
+    color: #f8f5ed;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin: 10px 0 20px;
+}
+
+.resource-directory p {
+    color: #d6d0c7;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.directory-button {
+    display: inline-block;
+    flex-shrink: 0;
+
+    padding: 16px 22px;
+    background: #b91e2d;
+    color: #ffffff;
+
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    transition: background 0.2s ease;
+}
+
+.directory-button:hover {
+    background: #961723;
+}
+
+
+/* Card animation */
+
+@keyframes resourceFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 1050px) {
+
+    #resource-results {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resource-directory {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 650px) {
+
+    #resource-results {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-finder {
+        padding: 18px;
+    }
+
+    .career-card {
+        padding: 20px;
+    }
+
+    .filter-btn {
+        font-size: 0.78rem;
+        padding: 10px 14px;
+    }
+
+    .resource-directory {
+        padding: 25px;
+    }
+
+    .directory-button {
+        max-width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .career-card {
+        animation: none;
+    }
+
+    .career-card,
+    .filter-btn,
+    .career-link span {
+        transition: none;
+    }
+}
+
