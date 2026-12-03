@@ -1930,3 +1930,467 @@
     font-size: 0.8rem;
     font-weight: 600;
 }
+
+/* =================================
+   EDUCATIONAL TOOLKIT
+   ================================= */
+
+.toolkit-section {
+    background: #f8f5ed;
+    color: #202020;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.toolkit-heading {
+    max-width: 850px;
+    margin-bottom: 45px;
+}
+
+.toolkit-heading .eyebrow {
+    color: #b91e2d;
+}
+
+.toolkit-heading h2 {
+    color: #202020;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    line-height: 1.05;
+    margin: 15px 0 25px;
+}
+
+.toolkit-heading .lead {
+    color: #57534e;
+    max-width: 700px;
+    line-height: 1.8;
+}
+
+
+/* Toolkit grid */
+
+.toolkit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.toolkit-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #ffffff;
+    border: 1px solid #ddd5c7;
+    border-radius: 12px;
+
+    padding: 35px;
+    overflow: hidden;
+
+    transition:
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.toolkit-card:hover {
+    border-color: #b91e2d;
+    box-shadow: 0 10px 25px #00000008;
+}
+
+.toolkit-number {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1;
+
+    color: #ede7de;
+    pointer-events: none;
+}
+
+.toolkit-icon {
+    display: grid;
+    place-items: center;
+
+    width: 60px;
+    height: 60px;
+
+    background: #f5e4e4;
+    color: #b91e2d;
+
+    font-size: 2rem;
+    font-weight: 700;
+    border-radius: 10px;
+
+    margin-bottom: 25px;
+}
+
+.toolkit-category {
+    color: #b91e2d;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.toolkit-card h3 {
+    color: #202020;
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.toolkit-card > p:not(.toolkit-category) {
+    color: #625e58;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.toolkit-link {
+    display: block;
+
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #e5dfd5;
+
+    color: #b91e2d;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.toolkit-link:hover {
+    text-decoration: underline;
+}
+
+.toolkit-secondary-link {
+    display: block;
+    color: #625e58;
+    font-size: 0.8rem;
+    margin-top: 15px;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   SHARE BANNER
+   ================================= */
+
+.share-banner {
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    align-items: center;
+    gap: 50px;
+
+    background: #202020;
+    color: #f8f5ed;
+
+    border-radius: 15px;
+    padding: 50px;
+
+    margin-top: 35px;
+}
+
+.share-text .eyebrow {
+    color: #ff8585;
+}
+
+.share-text h3 {
+    color: #f8f5ed;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.1;
+    margin: 15px 0 20px;
+}
+
+.share-text > p {
+    color: #d6d0c7;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.share-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.share-actions button {
+    background: #b91e2d;
+    color: #ffffff;
+
+    border: 1px solid #b91e2d;
+    border-radius: 6px;
+
+    padding: 14px 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.share-actions button:hover {
+    background: #961723;
+}
+
+.share-actions button[hidden] {
+    display: none;
+}
+
+#share-status {
+    color: #f8f5ed;
+    font-size: 0.85rem;
+    margin-top: 15px;
+    min-height: 20px;
+}
+
+
+/* QR code */
+
+.share-qr {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+#website-qr {
+    width: 100%;
+    min-height: 20px;
+}
+
+#website-qr img,
+#website-qr canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.share-qr p {
+    color: #202020;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin: 15px 0 8px;
+}
+
+#download-qr {
+    color: #b91e2d;
+    background: transparent;
+    border: none;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#download-qr:hover {
+    text-decoration: underline;
+}
+
+
+/* Responsive design */
+
+@media (max-width: 750px) {
+
+    .toolkit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .toolkit-card {
+        padding: 25px;
+    }
+
+    .share-banner {
+        grid-template-columns: 1fr;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .share-qr {
+        max-width: 220px;
+        width: 100%;
+        justify-self: center;
+    }
+
+}
+
+/* =================================
+   ABOUT THE PROJECT
+   ================================= */
+
+.about-project {
+    background: #f8f5ed;
+    color: #202020;
+
+    padding-top: 80px;
+    padding-bottom: 60px;
+}
+
+.about-heading {
+    max-width: 850px;
+    margin-bottom: 40px;
+}
+
+.about-heading .eyebrow {
+    color: #b91e2d;
+}
+
+.about-heading h2 {
+    color: #202020;
+
+    font-size: clamp(3rem, 6vw, 5rem);
+    line-height: 1.05;
+
+    margin: 15px 0 20px;
+}
+
+.about-heading .lead {
+    color: #625e58;
+}
+
+
+/* Project statistics */
+
+.project-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+    margin: 40px 0 55px;
+}
+
+.project-stat {
+    border-top: 3px solid #b91e2d;
+    padding: 25px 10px;
+}
+
+.project-stat strong {
+    display: block;
+
+    color: #b91e2d;
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 900;
+    line-height: 1;
+
+    margin-bottom: 12px;
+}
+
+.project-stat span {
+    color: #625e58;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+
+/* About content */
+
+.about-project-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+.about-project-content .eyebrow {
+    color: #b91e2d;
+}
+
+.about-project-content h3 {
+    color: #202020;
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+    line-height: 1.2;
+    margin: 15px 0 25px;
+}
+
+.about-project-content > p {
+    color: #57534e;
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+
+/* Community partner */
+
+.about-partner {
+    background: #202020;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.about-partner .eyebrow {
+    color: #ff8585;
+}
+
+.about-partner h3 {
+    color: #f8f5ed;
+    font-size: 2rem;
+    margin: 15px 0 20px;
+}
+
+.about-partner p {
+    color: #d6d0c7;
+    line-height: 1.8;
+}
+
+.about-partner-link {
+    display: inline-block;
+
+    color: #ffffff;
+    background: #b91e2d;
+
+    padding: 14px 18px;
+    margin-top: 20px;
+    border-radius: 6px;
+
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+/* Acknowledgments */
+
+.project-acknowledgment {
+    border-top: 1px solid #ddd5c7;
+    margin-top: 45px;
+    padding-top: 30px;
+}
+
+.project-acknowledgment h3 {
+    color: #202020;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.project-acknowledgment p {
+    color: #625e58;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    max-width: 850px;
+}
+
+
+@media (max-width: 750px) {
+
+    .about-project-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .project-stats {
+        gap: 10px;
+    }
+
+    .project-stat span {
+        font-size: 0.75rem;
+    }
+
+    .about-partner {
+        padding: 25px;
+    }
+
+}
