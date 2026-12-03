@@ -267,3 +267,54 @@ function initializeStorytelling() {
 }
 
 initializeStorytelling();
+
+
+/* =================================
+   CLOSING MESSAGE ANIMATION
+   ================================= */
+
+const closingSection = document.querySelector(
+    ".closing-section"
+);
+
+const closingReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+).matches;
+
+if (
+    closingSection &&
+    !closingReducedMotion &&
+    "IntersectionObserver" in window
+) {
+
+    closingSection.classList.add("closing-animate");
+
+    const closingObserver = new IntersectionObserver(
+        entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add(
+                        "closing-visible"
+                    );
+
+                    closingObserver.unobserve(
+                        entry.target
+                    );
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.25
+        }
+    );
+
+    closingObserver.observe(closingSection);
+
+}
+
