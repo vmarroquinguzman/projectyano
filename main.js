@@ -1,7 +1,34 @@
 // These are topic summaries and research prompts, not verified event-level datasets.
 // Add reviewed facts, dates and source URLs before public release.
 const topics = [
-  {id:'deportation',number:'01',title:'Deportation',color:'#426e34',intro:'Explore the relationship between military service, immigration enforcement and citizenship.',items:[['Citizenship','How does military service relate to the civilian naturalization process? What requirements and limitations should applicants understand?'],['Detention','Explore the use of military facilities in immigration detention.'],['Military families','Examine how immigration enforcement can affect veterans and military families.']]},
+  
+{
+    id: 'deportation',
+    number: '01',
+    title: 'Deportation',
+    color: '#426e34',
+
+    intro: 'Explore the relationship between military service, immigration enforcement, and citizenship.',
+
+    items: [
+        [
+            'Citizenship',
+            'Military service can provide an expedited pathway to citizenship for eligible individuals, but enlistment does not automatically guarantee citizenship.'
+        ],
+        [
+            'Military flights',
+            'Our research examines how military aircraft and personnel have been involved in deportation operations.'
+        ],
+        [
+            'Fort Bliss',
+            'Explore the use of military facilities for immigration detention and the concerns surrounding detention conditions.'
+        ],
+        [
+            'Military families',
+            'Examine how immigration enforcement can affect veterans, active-duty service members, and their families.'
+        ]
+    ]
+},
   {
     id: 'seizures',
     number: '02',
@@ -24,9 +51,22 @@ const topics = [
             'How do economic and strategic interests influence military decisions? Consider the relationship between military service, natural resources, and national sovereignty.'
         ]
     ]
-},,
+},
   {id:'strikes',number:'03',title:'Strikes',color:'#a93e17',intro:'Learn about air operations overseas and their effects on civilian communities.',items:[['Somalia','Explore documented air operations and their humanitarian consequences.'],['Yemen','Examine reporting on military operations and civilian impacts.'],['Evidence','Compare sources, definitions and estimates before drawing conclusions from strike data.']]},
-  {id:'invasions',number:'04',title:'U.S. Invasions',color:'#74368c',intro:'Explore domestic military deployments and the legal questions surrounding them.',items:[['Los Angeles','Research the 2025 military deployment and related legal proceedings.'],['Portland','Explore proposed deployments and legal challenges.'],['Chicago','Examine reporting on deployment plans and legal disputes.']]}
+  {id:'invasions',number:'04',title:'U.S. Invasions',color:'#74368c',intro:'Explore domestic military deployments and the legal questions surrounding them.',items: [
+    [
+        'Los Angeles',
+        'In June 2025, the Trump administration deployed National Guard troops to Los Angeles amid protests related to immigration enforcement. The deployment prompted legal challenges and debate over the military’s role in civilian law enforcement.'
+    ],
+    [
+        'Portland',
+        'In September 2025, the administration announced plans to deploy National Guard troops to Portland. Federal court proceedings challenged the authority and justification for the deployment.'
+    ],
+    [
+        'Chicago',
+        'In 2025, plans to use National Guard troops in Chicago faced legal challenges concerning federal authority and the military’s involvement in domestic law enforcement.'
+    ]
+]}
 ];
 const root = document.querySelector('#topic-sections');
 for (const topic of topics) {

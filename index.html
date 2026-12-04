@@ -4,21 +4,115 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Before You Sign | Project YANO student project</title>
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
 <link rel="stylesheet" href="style.css">
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
 <script src="main.js" defer></script>
 <script src="map.js" defer></script>
-<script src="script.js" defer></script>
 <script src="strikes.js" defer></script>
 <script src="seizures.js" defer></script>
-<script src="invasions.js" defer></script>
 <script src="deportation.js" defer></script>
+<script src="resources.js" defer></script>
+<script src="videos.js" defer></script>
+<script src="sources.js" defer></script>
+<script src="storytelling.js" defer></script>
+<script src="toolkit.js" defer></script>
+
 </head>
 <body>
 <header><a class="brand" href="#home">PROJECT <b>YANO</b><small>CCE 120</small></a><nav aria-label="Main navigation"><a href="#explore">Explore</a><a href="#resources">Resources</a><a href="toolkit.html">Toolkit</a><a href="#sources">Sources</a></nav></header>
 <main id="home">
-<section class="hero"><div class="hero-inner"><p class="eyebrow">KNOW YOUR OPTIONS</p><h1>BEFORE<br>YOU <span>SIGN.</span></h1><p class="intro">Some things you should know before joining the U.S. military.</p><p>Explore four topics from Project YANO’s educational infographic, learn about military service, and discover alternative career resources.</p><div class="hero-actions"><a class="button" href="#explore">Explore the issues ↓</a><a class="button button-outline" href="toolkit.html">View the toolkit →</a></div></div><div class="hero-art" aria-hidden="true"><span>!</span></div></section>
+
+<section class="hero">
+
+    <div class="hero-inner">
+
+        <p class="eyebrow hero-reveal">
+            KNOW YOUR OPTIONS
+        </p>
+
+        <h1 class="hero-title">
+            <span class="title-line">
+                <span>BEFORE</span>
+            </span>
+
+            <span class="title-line">
+                <span>YOU <em>SIGN.</em></span>
+            </span>
+        </h1>
+
+        <div class="hero-reveal hero-description">
+
+            <p class="intro">
+                Some things you should know before
+                joining the U.S. military.
+            </p>
+
+            <p>
+                Explore the realities of military service,
+                ask questions, and discover the opportunities
+                available to you before making a commitment.
+            </p>
+
+            <div class="hero-actions">
+                <a class="button" href="#explore">
+                    Explore the issues ↓
+                </a>
+                <a class="button button-outline" href="toolkit.html">
+                    View the toolkit →
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+        <span>!</span>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+    </div>
+
+</section>
+
+<section class="story-intro">
+
+    <div class="story-intro-inner">
+
+        <p class="eyebrow">
+            AN INFORMED DECISION
+        </p>
+
+        <h2 class="reveal">
+            A career.<br>
+            An education.<br>
+            A chance to serve.
+        </h2>
+
+        <p class="story-question reveal">
+            What else should you know
+            before making a commitment?
+        </p>
+
+        <p class="story-description reveal">
+            Explore four topics from Project YANO's
+            educational materials that examine the
+            responsibilities and realities of military service.
+        </p>
+
+        <a href="#explore" class="story-arrow"
+           aria-label="Explore the four topics">
+            ↓
+        </a>
+
+    </div>
+
+</section>
+
 <section id="explore" class="section"><p class="eyebrow">THE INTERACTIVE INFOGRAPHIC</p><h2>Four topics. One important decision.</h2><p class="lead">Select a topic to explore its context, examples, and educational video.</p><div class="topic-grid">
 <a class="topic green" href="#deportation"><span>01 /</span><h3>Deportation</h3><p>Immigration and military service.</p><span class="arrow">Explore →</span></a>
 <a class="topic blue" href="#seizures"><span>02 /</span><h3>Seizures</h3><p>Land, resources, and military power.</p><span class="arrow">Explore →</span></a>
@@ -26,7 +120,502 @@
 <a class="topic purple" href="#invasions"><span>04 /</span><h3>U.S. Invasions</h3><p>Military deployments within U.S. communities.</p><span class="arrow">Explore →</span></a>
 </div><details class="original"><summary>View the original infographic</summary><img src="images/infographic.webp" alt="Original Project YANO infographic about deportation, seizures, strikes and U.S. invasions" loading="lazy"></details></section>
 <div id="topic-sections"></div>
-<section id="resources" class="resources section"><p class="eyebrow">EXPLORE YOUR OPTIONS</p><h2>Your future.<br><em>Your decision.</em></h2><p class="lead">Explore educational and career pathways, ask questions, and compare your options before making a commitment.</p><div class="resource-grid"><article><h3>Education</h3><p>Explore college and other educational pathways.</p></article><article><h3>Financial aid</h3><p>Learn about ways to fund your education.</p></article><article><h3>Career training</h3><p>Explore job training and placement resources.</p></article><article><h3>Community engagement</h3><p>Discover opportunities to serve your community.</p></article></div><a class="button" href="https://projectyano.org/">Visit Project YANO ↗</a></section>
+
+<section id="resources" class="resources section">
+
+    <div class="resource-heading reveal">
+
+        <p class="eyebrow">
+            YOUR FUTURE. YOUR OPTIONS.
+        </p>
+
+        <h2>What does your future look like?</h2>
+
+        <p class="lead">
+            Whether you want to pursue an education,
+            develop new skills, build a career, or serve
+            your community, there are different pathways
+            available to you.
+        </p>
+
+    </div>
+
+    <div class="resource-finder">
+
+        <h3>Find opportunities that interest you</h3>
+
+        <p class="filter-instructions">
+            Select a category to explore available resources.
+        </p>
+
+        <div class="resource-filters">
+
+            <button class="filter-btn active"
+                    data-filter="all"
+                    aria-pressed="true">
+                All resources
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="education"
+                    aria-pressed="false">
+                Education
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="financial"
+                    aria-pressed="false">
+                Financial aid
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="career"
+                    aria-pressed="false">
+                Career training
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="community"
+                    aria-pressed="false">
+                Community service
+            </button>
+
+        </div>
+
+        <p id="resource-count" aria-live="polite"></p>
+
+        <div id="resource-results"></div>
+
+        <p class="resource-note">
+            Program requirements, availability, and eligibility
+            may change. Visit each organization's website
+            for the most up-to-date information.
+        </p>
+
+    </div>
+
+    <div class="resource-directory reveal">
+
+        <div>
+
+            <p class="eyebrow">
+                MORE OPPORTUNITIES
+            </p>
+
+            <h3>Keep exploring.</h3>
+
+            <p>
+                Project YANO provides additional resources
+                for educational opportunities, job training,
+                financial aid, and community engagement.
+            </p>
+
+        </div>
+
+        <a href="https://projectyano.org/tags/non-military-alternatives"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="directory-button">
+
+            Explore Project YANO's resources ↗
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- EDUCATIONAL TOOLKIT -->
+
+<section id="toolkit" class="section toolkit-section">
+
+    <div class="toolkit-heading reveal">
+
+        <p class="eyebrow">
+            TAKE THE NEXT STEP
+        </p>
+
+        <h2>Knowledge worth sharing.</h2>
+
+        <p class="lead">
+            Take these resources beyond this website.
+            Explore and share educational materials
+            with your friends, classmates, educators,
+            and community.
+        </p>
+
+    </div>
+
+    <div class="toolkit-grid">
+
+        <!-- Original infographic -->
+
+        <article class="toolkit-card reveal">
+
+            <span class="toolkit-number">01</span>
+
+            <div class="toolkit-icon">▤</div>
+
+            <p class="toolkit-category">
+                PRINTABLE MATERIAL
+            </p>
+
+            <h3>The Original Infographic</h3>
+
+            <p>
+                Explore the Project YANO educational
+                material that inspired our website
+                and video series.
+            </p>
+
+            <a href="https://projectyano.org/format/printable-resources"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="toolkit-link">
+
+                View printable materials ↗
+
+            </a>
+
+            <a href="images/infographic.webp"
+               download="project-yano-infographic.webp"
+               class="toolkit-secondary-link">
+
+                Download infographic image ↓
+
+            </a>
+
+        </article>
+
+
+        <!-- Video series -->
+
+        <article class="toolkit-card reveal">
+
+            <span class="toolkit-number">02</span>
+
+            <div class="toolkit-icon">▷</div>
+
+            <p class="toolkit-category">
+                DIGITAL MEDIA
+            </p>
+
+            <h3>Educational Video Series</h3>
+
+            <p>
+                Explore deportation, seizures, strikes,
+                and U.S. invasions through our four
+                educational video sections.
+            </p>
+
+            <a href="#explore"
+               class="toolkit-link">
+
+                Explore the video sections →
+
+            </a>
+
+        </article>
+
+
+        <!-- Financial aid -->
+
+        <article class="toolkit-card reveal">
+
+            <span class="toolkit-number">03</span>
+
+            <div class="toolkit-icon">$</div>
+
+            <p class="toolkit-category">
+                EDUCATION
+            </p>
+
+            <h3>College Financial Aid Directory</h3>
+
+            <p>
+                Explore national and California-specific
+                resources that can help you fund
+                your college education.
+            </p>
+
+            <a href="https://projectyano.org/tags/non-military-alternatives"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="toolkit-link">
+
+                Explore directory ↗
+
+            </a>
+
+        </article>
+
+
+        <!-- Career training -->
+
+        <article class="toolkit-card reveal">
+
+            <span class="toolkit-number">04</span>
+
+            <div class="toolkit-icon">↗</div>
+
+            <p class="toolkit-category">
+                CAREER DEVELOPMENT
+            </p>
+
+            <h3>Alternative Training &amp; Job Placement</h3>
+
+            <p>
+                Discover training programs, employment
+                resources, and alternative career
+                pathways in San Diego County.
+            </p>
+
+            <a href="https://projectyano.org/tags/non-military-alternatives"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="toolkit-link">
+
+                Explore directory ↗
+
+            </a>
+
+        </article>
+
+    </div>
+
+
+    <!-- Share website -->
+
+    <div class="share-banner reveal">
+
+        <div class="share-text">
+
+            <p class="eyebrow">
+                SPREAD THE KNOWLEDGE
+            </p>
+
+            <h3>Share what you've learned.</h3>
+
+            <p>
+                Share this educational resource with
+                someone who may find it helpful.
+            </p>
+
+            <div class="share-actions">
+
+                <button id="copy-website-link"
+                        type="button">
+
+                    Copy website link
+
+                </button>
+
+                <button id="share-website"
+                        type="button"
+                        hidden>
+
+                    Share website ↗
+
+                </button>
+
+            </div>
+
+            <p id="share-status"
+               role="status"
+               aria-live="polite">
+            </p>
+
+        </div>
+
+        <div class="share-qr">
+
+            <div id="website-qr"></div>
+
+            <p>Scan to explore</p>
+
+            <button id="download-qr" type="button">
+                Download QR code ↓
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="closing-section">
+
+    <div class="closing-inner">
+
+        <p class="closing-eyebrow reveal">
+            BEFORE YOU SIGN.
+        </p>
+
+        <h2 class="closing-title">
+
+            <span class="closing-line">
+                YOUR FUTURE.
+            </span>
+
+            <span class="closing-line">
+                YOUR OPTIONS.
+            </span>
+
+            <span class="closing-line closing-accent">
+                YOUR DECISION.
+            </span>
+
+        </h2>
+
+        <p class="closing-description reveal">
+
+            Ask questions. Explore your opportunities.
+            Make an informed decision about your future.
+
+        </p>
+
+        <a href="https://projectyano.org/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="closing-button reveal">
+
+            Learn more about Project YANO ↗
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT THE PROJECT -->
+
+<section id="about-project"
+         class="section about-project">
+
+    <div class="about-heading reveal">
+
+        <p class="eyebrow">
+            BEHIND THE PROJECT
+        </p>
+
+        <h2>From paper to pixels.</h2>
+
+        <p class="lead">
+            A collaboration between UC San Diego
+            students and Project YANO.
+        </p>
+
+    </div>
+
+    <div class="project-stats reveal">
+
+        <div class="project-stat">
+            <strong>1</strong>
+            <span>Original infographic</span>
+        </div>
+
+        <div class="project-stat">
+            <strong>4</strong>
+            <span>Educational video topics</span>
+        </div>
+
+        <div class="project-stat">
+            <strong>4</strong>
+            <span>Interactive visualizations</span>
+        </div>
+
+    </div>
+
+    <div class="about-project-grid">
+
+        <div class="about-project-content reveal">
+
+            <p class="eyebrow">
+                OUR APPROACH
+            </p>
+
+            <h3>
+                Community engagement meets
+                digital storytelling.
+            </h3>
+
+            <p>
+                This project was developed as part of
+                CCE 120 at UC San Diego in collaboration
+                with Project YANO, the Project on Youth
+                and Non-Military Opportunities.
+            </p>
+
+            <p>
+                Using Project YANO's existing educational
+                materials as our foundation, we developed
+                a short-form educational video series
+                and an interactive website to make the
+                information more accessible and engaging.
+            </p>
+
+            <p>
+                Through data visualization, interactive
+                maps, digital storytelling, and educational
+                resources, we hope to provide young people
+                with opportunities to explore information
+                and make informed decisions about
+                their future.
+            </p>
+
+        </div>
+
+        <div class="about-partner reveal">
+
+            <p class="eyebrow">
+                OUR COMMUNITY PARTNER
+            </p>
+
+            <h3>Project YANO</h3>
+
+            <p>
+                Project YANO is a nonprofit organization
+                that provides educational information
+                about military enlistment and resources
+                for alternative education, employment,
+                and community engagement opportunities.
+            </p>
+
+            <a href="https://projectyano.org/about"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="about-partner-link">
+
+                Learn about Project YANO ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="project-acknowledgment">
+
+        <h3>Acknowledgments</h3>
+
+        <p>
+            We would like to thank Oren, Liana,
+            and Project YANO for their guidance,
+            feedback, and educational resources
+            throughout this project.
+        </p>
+
+        <p>
+            Developed by UC San Diego students
+            as part of CCE 120, Fall 2026.
+        </p>
+
+    </div>
+
+</section>
+
+
 <section id="sources" class="section sources"><p class="eyebrow">TRANSPARENCY</p><h2>Sources & credits</h2><p>Based on Project YANO’s infographic, <cite>Some Things You Should Know Before Joining the U.S. Military.</cite></p><p><a href="https://projectyano.org/">Project YANO website</a></p><p>Student project developed for UC San Diego CCE 120. Draft educational resource; not an official publication unless approved by Project YANO.</p><p>Additional source links and video transcripts will be added after verification and review.</p></section>
 </main><footer>Project YANO × UC San Diego CCE 120 <a href="#home">Back to top ↑</a></footer>
 </body></html>
