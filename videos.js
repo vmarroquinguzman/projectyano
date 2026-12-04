@@ -81,7 +81,7 @@ function initializeVideos() {
 
                 <video controls
                        playsinline
-                       preload="none"
+                       preload="metadata"
                        hidden
                        aria-label="${item.title} educational video">
                 </video>

@@ -1755,7 +1755,8 @@ figure{margin:20px 0}figure img{width:100%;border-radius:8px}figcaption{font-siz
 
 .educational-video {
     width: 100%;
-    max-width: 340px;
+    /* never taller than the screen: width = (viewport height - header & labels) x 9/16 */
+    max-width: min(340px, calc((100vh - 200px) * 9 / 16));
     margin: 0 auto;
 }
 
@@ -1781,6 +1782,8 @@ figure{margin:20px 0}figure img{width:100%;border-radius:8px}figcaption{font-siz
     display: block;
     width: 100%;
     height: 100%;
+    max-height: none;   /* override the global video{max-height:440px} so it fills the 9:16 frame */
+    border-radius: 0;
     object-fit: contain;
     background: #202020;
 }
@@ -1901,7 +1904,7 @@ figure{margin:20px 0}figure img{width:100%;border-radius:8px}figcaption{font-siz
 @media (max-width: 700px) {
 
     .educational-video {
-        max-width: 300px;
+        max-width: min(300px, calc((100vh - 160px) * 9 / 16));
         margin-top: 25px;
     }
 
