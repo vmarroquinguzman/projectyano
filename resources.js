@@ -22,7 +22,19 @@ const careerResources = [
         description:
             "Discover employment training and job placement programs for young people in San Diego County.",
 
-        link: "https://projectyano.org/tags/non-military-alternatives"
+        link: "https://projectyano.org/resources/alternative-training-and-job-placement-resource-directory"
+    },
+
+    {
+        title: "Counseling Students on the Military",
+        categories: ["education"],
+        label: "Project YANO",
+        icon: "🧭",
+
+        description:
+            "A guide for school counselors and educators on how to talk with students who are considering joining the military.",
+
+        link: "https://projectyano.org/resources/counseling-students-on-the-military"
     },
 
     {
