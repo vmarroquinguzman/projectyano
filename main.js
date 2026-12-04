@@ -74,7 +74,7 @@ for (const topic of topics) {
   section.className = 'topic-section';
   section.id = topic.id;
   section.style.setProperty('--accent', topic.color);
-  section.innerHTML = `<div class="section"><p class="eyebrow">${topic.number} / ${topic.title}</p><h2>${topic.title}</h2><p class="lead">${topic.intro}</p><div class="detail-grid"><div class="interactive"><h3>Explore the topic</h3><p>Select an example to learn what to investigate.</p><div class="tabs" role="group" aria-label="${topic.title} examples"></div><div class="panel" aria-live="polite"><h4></h4><p></p></div></div><div><div class="video-placeholder"><span aria-hidden="true">▷</span><strong>${topic.title}</strong><small>Educational video coming soon</small></div><!-- Replace the placeholder above with a video element when approved footage is available. --></div></div></div>`;
+  section.innerHTML = `<div class="section"><p class="eyebrow">${topic.number} / ${topic.title}</p><h2>${topic.title}</h2><p class="lead">${topic.intro}</p><div class="detail-grid"><div class="interactive"><h3>Explore the topic</h3><p>Select an example to explore the evidence and learn more.</p><div class="tabs" role="group" aria-label="${topic.title} examples"></div><div class="panel" aria-live="polite"><h4></h4><p></p></div></div><div><div class="video-placeholder"><span aria-hidden="true">▷</span><strong>${topic.title}</strong><small>Educational video coming soon</small></div><!-- Replace the placeholder above with a video element when approved footage is available. --></div></div></div>`;
   const tabs = section.querySelector('.tabs');
   const panel = section.querySelector('.panel');
   function select(index) {

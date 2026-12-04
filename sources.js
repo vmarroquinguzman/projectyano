@@ -1,8 +1,8 @@
 
 const researchSources = {
 
+    
     deportation: [
-
         {
             organization: "USCIS",
 
@@ -10,13 +10,65 @@ const researchSources = {
                 "Naturalization Through Military Service",
 
             description:
-                "Information about eligibility and requirements for citizenship through military service.",
+                "Eligibility and application requirements for naturalization through military service.",
 
             url:
                 "https://www.uscis.gov/military/naturalization-through-military-service"
-        }
+        },
 
+        {
+            organization: "U.S. Navy",
+
+            title:
+                "Immigration Legal Guidance",
+
+            description:
+                "Information about military naturalization and immigration options for family members.",
+
+            url:
+                "https://jag.navy.mil/legal-services/rlso/immigration/"
+        },
+
+        {
+            organization: "Reuters",
+
+            title:
+                "U.S. military deportation flights to Guatemala",
+
+            description:
+                "January 27, 2025 reporting on the use of military aircraft in deportation operations.",
+
+            url:
+                "https://www.reuters.com/world/americas/us-military-aircraft-with-deported-migrants-lands-guatemala-official-says-2025-01-27/"
+        },
+
+        {
+            organization: "Human Rights Watch",
+
+            title:
+                "Immigration Detention at Fort Bliss",
+
+            description:
+                "July 15, 2026 report documenting detention population figures and allegations concerning conditions at Camp East Montana.",
+
+            url:
+                "https://www.hrw.org/report/2026/07/15/youre-only-getting-out-deported-or-dead/abusive-us-immigration-detention-at-ft"
+        },
+
+        {
+            organization: "Associated Press",
+
+            title:
+                "Immigration enforcement and military families",
+
+            description:
+                "August 2026 investigation examining the detention of veterans and relatives of military service members.",
+
+            url:
+                "https://apnews.com/article/3337173bff1f06153738c217da52e846"
+        }
     ],
+
 
     seizures: [
 
