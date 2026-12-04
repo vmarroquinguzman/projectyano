@@ -29,26 +29,27 @@ const topics = [
         ]
     ]
 },
-  {
+  
+{
     id: 'seizures',
     number: '02',
     title: 'Seizures',
     color: '#315a92',
 
-    intro: 'Explore the relationship between military force, territorial control, and natural resources.',
+    intro: 'Explore historical and contemporary examples of military intervention and its relationship to national sovereignty, strategic interests, and natural resources.',
 
     items: [
         [
             'Panama',
-            'In December 1989, the United States launched Operation Just Cause in Panama. Explore the historical relationship between U.S. military intervention, Panamanian sovereignty, and the strategic importance of the Panama Canal.'
+            'On December 20, 1989, the United States invaded Panama during Operation Just Cause. The Bush administration stated that its objectives included protecting American lives, restoring democracy, apprehending Manuel Noriega, and safeguarding the Panama Canal treaties. The intervention raises questions about the relationship between military power, strategic interests, and national sovereignty.'
         ],
         [
             'Venezuela',
-            'Explore the events discussed in our research concerning Venezuela, U.S. military activity, oil exports, and the relationship between natural resources and foreign policy.'
+            'Following the U.S. capture of Nicolás Maduro in January 2026, changes in U.S. oil policy affected Venezuelan oil exports. According to Reuters, exports increased from approximately 498,000 barrels per day in December 2025 to 800,000 in January 2026. These events illustrate the relationship between military intervention, economic policy, and natural resources.'
         ],
         [
             'Resources',
-            'How do economic and strategic interests influence military decisions? Consider the relationship between military service, natural resources, and national sovereignty.'
+            'Natural resources and strategic infrastructure can influence foreign policy decisions. The Panama Canal and Venezuelan oil represent two different examples of economically significant resources. When examining military interventions, it is important to consider their stated objectives, economic interests, and consequences for national sovereignty.'
         ]
     ]
 },

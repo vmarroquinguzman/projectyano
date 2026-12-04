@@ -44,7 +44,9 @@ async function createSeizuresMap() {
         <div class="world-map-header">
             <div>
                 <h3>Military Intervention and Resources</h3>
-                <p>Select a country to explore an example.</p>
+                <p>Select a highlighted country to explore
+                its historical context and supporting evidence.
+                </p>
             </div>
 
             <button id="reset-world-map" type="button">
@@ -61,6 +63,193 @@ async function createSeizuresMap() {
     `;
 
     interactive.insertBefore(container, tabs);
+
+
+// =================================
+// HISTORICAL CONTEXT AND FACTS
+// =================================
+
+const caseStudies = [
+
+    {
+        date: "DECEMBER 20, 1989",
+
+        title: "Operation Just Cause",
+
+        statistic: "Panama Canal",
+
+        statLabel:
+            "Protecting the Panama Canal treaties was one of the stated objectives of the intervention.",
+
+        description:
+            "The United States invaded Panama in December 1989 to remove Manuel Noriega. The Bush administration also identified protecting American lives, restoring democracy, and safeguarding the canal treaties as objectives of the intervention.",
+
+        sourceName:
+            "George H.W. Bush Presidential Library",
+
+        sourceURL:
+            "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/letter-speaker-house-representatives-and-16"
+    },
+
+    {
+        date: "JANUARY 2026",
+
+        title: "Military intervention and oil",
+
+        statistic: "800,000",
+
+        statLabel:
+            "Approximate barrels of Venezuelan oil exported per day in January 2026.",
+
+        description:
+            "Following the U.S. capture of Nicolás Maduro, changes in U.S. oil policy affected Venezuelan oil exports. Reuters reported that exports increased from approximately 498,000 barrels per day in December 2025 to 800,000 in January 2026.",
+
+        sourceName:
+            "Reuters — February 2, 2026",
+
+        sourceURL:
+            "https://www.reuters.com/business/energy/venezuelas-oil-exports-bounce-800000-bpd-january-under-us-control-shipping-data-2026-02-02/"
+    },
+
+    {
+        date: "BROADER CONTEXT",
+
+        title: "Resources and national sovereignty",
+
+        statistic: "Land. Trade. Oil.",
+
+        statLabel:
+            "Strategic and economic interests in foreign policy.",
+
+        description:
+            "The Panama Canal and Venezuelan oil represent different examples of economically significant resources. When examining military interventions, consider their stated objectives alongside their economic interests and consequences for national sovereignty.",
+
+        sourceName: "",
+        sourceURL: ""
+    }
+
+];
+
+
+// Replace the original information panel
+
+const casePanel = section.querySelector(".panel");
+
+casePanel.classList.add("seizures-case-panel");
+
+casePanel.innerHTML = `
+
+    <span id="case-date"></span>
+
+    <h4 id="case-title"></h4>
+
+    <div class="case-stat-block">
+
+        <strong id="case-statistic"></strong>
+
+        <p id="case-stat-label"></p>
+
+    </div>
+
+    <p id="case-description"></p>
+
+    <a id="case-source"
+       target="_blank"
+       rel="noopener noreferrer">
+    </a>
+
+`;
+
+
+// Update information when a country is selected
+
+function updateCaseStudy(index) {
+
+    const study = caseStudies[index];
+
+    if (!study) return;
+
+    casePanel.querySelector(
+        "#case-date"
+    ).textContent = study.date;
+
+    casePanel.querySelector(
+        "#case-title"
+    ).textContent = study.title;
+
+    casePanel.querySelector(
+        "#case-statistic"
+    ).textContent = study.statistic;
+
+    casePanel.querySelector(
+        "#case-stat-label"
+    ).textContent = study.statLabel;
+
+    casePanel.querySelector(
+        "#case-description"
+    ).textContent = study.description;
+
+    const source = casePanel.querySelector(
+        "#case-source"
+    );
+
+    source.hidden = !study.sourceURL;
+
+    if (study.sourceURL) {
+
+        source.href = study.sourceURL;
+
+        source.textContent =
+            study.sourceName + " ↗";
+
+    }
+
+}
+
+
+// Connect the case studies to the existing buttons
+
+buttons.forEach((button, index) => {
+
+    button.addEventListener("click", () => {
+
+        updateCaseStudy(index);
+
+    });
+
+});
+
+updateCaseStudy(0);
+
+
+// =================================
+// KEY TAKEAWAY
+// =================================
+
+const takeaway = document.createElement("div");
+
+takeaway.className = "topic-takeaway";
+
+takeaway.innerHTML = `
+
+    <span class="takeaway-label">
+        KEY TAKEAWAY
+    </span>
+
+    <h3>Consider the interests involved.</h3>
+
+    <p>
+        Military interventions can involve strategic,
+        political, and economic interests. Understanding
+        those interests provides important context for
+        the responsibilities associated with military
+        service and its consequences for other nations.
+    </p>
+
+`;
+
+casePanel.after(takeaway);
+
 
     const width = 850;
     const height = 470;
@@ -146,7 +335,7 @@ async function createSeizuresMap() {
         .attr("x", d => d.dx)
         .attr("y", d => d.dy)
         .attr("text-anchor", d => d.anchor)
-        .text(d => d.name);
+        .text(d => `${d.name} (${d.year})`);
 
     // Zoom behavior
 

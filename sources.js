@@ -70,23 +70,64 @@ const researchSources = {
     ],
 
 
-    seizures: [
+    
+seizures: [
 
-        {
-            organization:
-                "U.S. Army Center of Military History",
+    {
+        organization: "U.S. Army",
 
-            title:
-                "Operation Just Cause",
+        title:
+            "Operation Just Cause: The Invasion of Panama, December 1989",
 
-            description:
-                "Historical documentation of the U.S. military intervention in Panama in December 1989.",
+        description:
+            "Historical background on the U.S. military intervention in Panama and the removal of Manuel Noriega.",
 
-            url:
-                "https://history.army.mil/Publications/Publications-Catalog/Operation-JUST-CAUSE/"
-        }
+        url:
+            "https://www.army.mil/article/14302/operation_just_cause_the_invasion_of_panama_december_1989"
+    },
 
-    ],
+    {
+        organization:
+            "George H.W. Bush Presidential Library",
+
+        title:
+            "Letter to Congress on United States Military Action in Panama",
+
+        description:
+            "December 1989 primary source explaining the administration's stated objectives for the military intervention.",
+
+        url:
+            "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/letter-speaker-house-representatives-and-16"
+    },
+
+    {
+        organization: "U.S. Department of State",
+
+        title:
+            "Background Notes: Panama",
+
+        description:
+            "Historical context on U.S.-Panama relations and the significance of the Panama Canal.",
+
+        url:
+            "https://1997-2001.state.gov/background_notes/panama_0100_bgn.html"
+    },
+
+    {
+        organization: "Reuters",
+
+        title:
+            "Venezuela oil exports rise sharply in January under US control, data shows",
+
+        description:
+            "February 2, 2026 reporting on Venezuelan oil exports following the capture of Nicolás Maduro and changes in U.S. oil policy.",
+
+        url:
+            "https://www.reuters.com/business/energy/venezuelas-oil-exports-bounce-800000-bpd-january-under-us-control-shipping-data-2026-02-02/"
+    }
+
+],
+
 
     strikes: [
 
