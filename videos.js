@@ -96,16 +96,6 @@ function initializeVideos() {
 
             </div>
 
-            <details class="video-transcript">
-
-                <summary>Read video transcript</summary>
-
-                <div class="transcript-content">
-                    Transcript coming soon.
-                </div>
-
-            </details>
-
         `;
 
         placeholder.replaceWith(card);
@@ -183,32 +173,6 @@ function initializeVideos() {
                 track.src = item.captions;
 
                 video.appendChild(track);
-
-            })
-            .catch(() => {});
-
-        // Load the transcript from a text file.
-
-        fetch(`videos/${id}.txt`)
-            .then(response => {
-
-                if (!response.ok) {
-                    throw new Error("Transcript unavailable");
-                }
-
-                return response.text();
-
-            })
-            .then(text => {
-
-                if (
-                    !text.trim() ||
-                    /^\s*</.test(text)
-                ) return;
-
-                card.querySelector(
-                    ".transcript-content"
-                ).textContent = text;
 
             })
             .catch(() => {});
