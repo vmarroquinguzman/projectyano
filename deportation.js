@@ -8,45 +8,113 @@ function createDeportationTimeline() {
     const interactive = section.querySelector(".interactive");
     const tabs = section.querySelector(".tabs");
     const buttons = tabs.querySelectorAll("button");
-
+        
     const events = [
-        {
-            number: "01",
-            label: "Citizenship",
-            title: "Understanding the promise",
-            category: "Military enlistment",
-            description: "What should individuals understand about the relationship between military enlistment and citizenship?",
-            question: "Does military service automatically guarantee citizenship for you or your family?",
-            icon: "✦"
-        },
-        {
-            number: "02",
-            label: "Military flights",
-            title: "Military involvement in deportation",
-            category: "Immigration enforcement",
-            description: "Explore the involvement of military aircraft and personnel in immigration enforcement operations.",
-            question: "What responsibilities could military personnel have in these operations?",
-            icon: "✈"
-        },
-        {
-            number: "03",
-            label: "Fort Bliss",
-            title: "Military detention facilities",
-            category: "Immigration detention",
-            description: "Examine the use of military facilities for immigrant detention and the concerns raised about detention conditions.",
-            question: "How does the military's role extend beyond traditional combat operations?",
-            icon: "▦"
-        },
-        {
-            number: "04",
-            label: "Military families",
-            title: "The impact on families",
-            category: "Veterans and families",
-            description: "Explore how immigration enforcement can affect veterans and the families of military service members.",
-            question: "What protections and limitations should military families understand?",
-            icon: "◎"
-        }
-    ];
+    {
+        number: "01",
+        label: "Citizenship",
+        title: "Military service and citizenship",
+        category: "Military enlistment",
+
+        statistic: "Not automatic",
+
+        statLabel:
+            "Enlistment does not guarantee citizenship.",
+
+        description:
+            "Eligible service members may qualify for expedited naturalization, but they must still meet applicable legal requirements. Immigration benefits for relatives involve separate eligibility requirements and are not guaranteed by military service.",
+
+        question:
+            "What immigration benefits are you eligible for, and what requirements must you meet?",
+
+        sourceName:
+            "U.S. Navy — Immigration Legal Guidance",
+
+        sourceURL:
+            "https://jag.navy.mil/legal-services/rlso/immigration/",
+
+        icon: "✦"
+    },
+
+    {
+        number: "02",
+        label: "Military flights",
+        title: "Military involvement in deportation",
+        category: "Immigration enforcement",
+
+        statistic: "January 2025",
+
+        statLabel:
+            "Military deportation flights to Guatemala.",
+
+        description:
+            "In January 2025, U.S. military aircraft began supporting deportation operations under the Trump administration, including flights to Guatemala. These operations illustrate how military resources can be used to support civilian immigration enforcement.",
+
+        question:
+            "What responsibilities can military personnel have outside traditional combat roles?",
+
+        sourceName:
+            "Reuters — January 27, 2025",
+
+        sourceURL:
+            "https://www.reuters.com/world/americas/us-military-aircraft-with-deported-migrants-lands-guatemala-official-says-2025-01-27/",
+
+        icon: "✈"
+    },
+
+    {
+        number: "03",
+        label: "Fort Bliss",
+        title: "Military detention facilities",
+        category: "Immigration detention",
+
+        statistic: "Nearly 3,000",
+
+        statLabel:
+            "People detained by the end of September 2025.",
+
+        description:
+            "Camp East Montana, located at Fort Bliss in Texas, began receiving detainees in August 2025. By the end of September, nearly 3,000 people were held there. Human Rights Watch later documented allegations of mistreatment and inadequate medical care at the facility.",
+
+        question:
+            "What responsibilities do government agencies have toward people in detention?",
+
+        sourceName:
+            "Human Rights Watch — July 15, 2026",
+
+        sourceURL:
+            "https://www.hrw.org/report/2026/07/15/youre-only-getting-out-deported-or-dead/abusive-us-immigration-detention-at-ft",
+
+        icon: "▦"
+    },
+
+    {
+        number: "04",
+        label: "Military families",
+        title: "The impact on veterans and families",
+        category: "Veterans and families",
+
+        statistic: "125 veterans",
+
+        statLabel:
+            "Detained between January 20, 2025, and January 26, 2026.",
+
+        description:
+            "According to DHS figures reported by the Associated Press, immigration authorities detained 125 military veterans and arrested more than 150 immediate family members of former service members during this period. Military service does not automatically exempt individuals or their relatives from immigration enforcement.",
+
+        question:
+            "What immigration protections are available to veterans and their relatives, and what are their limitations?",
+
+        sourceName:
+            "Associated Press — August 2026",
+
+        sourceURL:
+            "https://apnews.com/article/3337173bff1f06153738c217da52e846",
+
+        icon: "◎"
+    }
+];
+
 
     let currentIndex = 0;
 
@@ -89,7 +157,20 @@ function createDeportationTimeline() {
 
             <h3 id="timeline-title"></h3>
 
+            <div class="timeline-stat-block">
+
+                <strong id="timeline-statistic"></strong>
+
+                <p id="timeline-stat-label"></p>
+
+            </div>
+
             <p id="timeline-description"></p>
+
+            <a id="timeline-source"
+                target="_blank"
+                rel="noopener noreferrer">
+            </a>
 
             <div class="timeline-question">
                 <span>THINK ABOUT IT</span>
@@ -112,6 +193,31 @@ function createDeportationTimeline() {
     `;
 
     interactive.insertBefore(container, tabs);
+
+    // Key takeaway
+
+    const takeaway = document.createElement("div");
+
+    takeaway.className = "topic-takeaway";
+
+    takeaway.innerHTML = `
+        <span class="takeaway-label">
+            KEY TAKEAWAY
+        </span>
+
+        <h3>Understand the requirements.</h3>
+
+        <p>
+            Military service may provide immigration benefits
+            for eligible individuals, but citizenship and
+            protections for relatives are not automatic.
+            Understand the eligibility requirements,
+            responsibilities, and limitations before
+            making a commitment.
+        </p>
+    `;
+
+    container.after(takeaway);
 
     // Create timeline markers
 
@@ -174,6 +280,27 @@ function createDeportationTimeline() {
         container.querySelector(
             "#timeline-description"
         ).textContent = event.description;
+
+        // Update highlighted statistic
+
+        container.querySelector(
+            "#timeline-statistic"
+        ).textContent = event.statistic;
+
+        container.querySelector(
+            "#timeline-stat-label"
+        ).textContent = event.statLabel;
+
+
+        // Update the source link
+
+        const sourceLink = container.querySelector(
+            "#timeline-source"
+        );
+
+        sourceLink.textContent = event.sourceName + " ↗";
+
+        sourceLink.href = event.sourceURL;
 
         container.querySelector(
             "#timeline-question"
