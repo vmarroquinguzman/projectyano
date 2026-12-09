@@ -3212,4 +3212,154 @@ figure{margin:20px 0}figure img{width:100%;border-radius:8px}figcaption{font-siz
 
 }
 
+/* =================================
+   PROFESSIONAL WEBSITE FOOTER
+   ================================= */
+
+.professional-footer {
+    background: #202020;
+    color: #f8f5ed;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 70px 7% 30px;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-brand {
+    border-bottom: 1px solid #494949;
+    padding-bottom: 35px;
+    margin-bottom: 40px;
+}
+
+.footer-brand h2 {
+    color: #f8f5ed;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1;
+    margin: 0 0 20px;
+}
+
+.footer-brand p {
+    color: #d6d0c7;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* Footer navigation */
+
+.footer-navigation {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.5fr;
+    gap: 45px;
+    margin-bottom: 45px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-column h3 {
+    color: #ff8585;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+}
+
+.footer-column a {
+    color: #f8f5ed;
+    font-size: 0.9rem;
+    text-decoration: none;
+    line-height: 1.6;
+    transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+    color: #ff8585;
+}
+
+.footer-column p {
+    color: #d6d0c7;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.footer-organization a {
+    color: #ff8585;
+}
+
+
+/* Bottom disclaimer */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    border-top: 1px solid #494949;
+    padding-top: 25px;
+}
+
+.footer-bottom p {
+    color: #bdb6ac;
+    font-size: 0.75rem;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0;
+}
+
+.back-to-top {
+    color: #f8f5ed;
+    font-size: 0.8rem;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.back-to-top:hover {
+    color: #ff8585;
+}
+
+.professional-footer a:focus-visible {
+    outline: 2px solid #ff8585;
+    outline-offset: 5px;
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 750px) {
+
+    .professional-footer {
+        padding: 45px 6% 25px;
+    }
+
+    .footer-navigation {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-organization {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+}
+
 
