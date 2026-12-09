@@ -129,21 +129,88 @@ seizures: [
 ],
 
 
-    strikes: [
+    
+strikes: [
 
-        {
-            organization: "Airwars",
+    {
+        organization: "Military Times",
 
-            title: "U.S. Forces in Somalia",
+        title:
+            "US carried out nearly 50 strikes in Somalia so far this year",
 
-            description:
-                "Documentation of military air operations and reported civilian harm in Somalia.",
+        description:
+            "April 2, 2026 reporting citing AFRICOM's strike counts for 2024, 2025, and early 2026.",
 
-            url:
-                "https://airwars.org/conflicts/us-forces-in-somalia/"
-        }
+        url:
+            "https://www.militarytimes.com/news/your-military/2026/04/02/us-carried-out-nearly-50-strikes-in-somalia-so-far-this-year/"
+    },
 
-    ],
+    {
+        organization: "Stars and Stripes",
+
+        title:
+            "US airstrikes in Somalia return after brief pause",
+
+        description:
+            "June 22, 2026 reporting identifying an updated count of 68 strikes for the year to date.",
+
+        url:
+            "https://www.stripes.com/theaters/africa/2026-06-22/africom-somalia-air-strikes-22042447.html"
+    },
+
+    {
+        organization: "U.S. Africa Command",
+
+        title:
+            "AFRICOM Strike Reporting",
+
+        description:
+            "Official reporting on U.S. military air operations and their stated objectives.",
+
+        url:
+            "https://www.africom.mil/what-we-do/strikes"
+    },
+
+    {
+        organization: "Airwars",
+
+        title:
+            "U.S. Forces in Somalia",
+
+        description:
+            "Independent monitoring of reported civilian harm associated with U.S. military operations in Somalia.",
+
+        url:
+            "https://airwars.org/conflicts/us-forces-in-somalia/"
+    },
+
+    {
+        organization: "Human Rights Watch",
+
+        title:
+            "Yemen: US Strikes on Port an Apparent War Crime",
+
+        description:
+            "June 4, 2025 investigation documenting civilian harm and infrastructure damage at Ras Issa Port.",
+
+        url:
+            "https://www.hrw.org/news/2025/06/04/yemen-us-strikes-on-port-an-apparent-war-crime"
+    },
+
+    {
+        organization: "Amnesty International",
+
+        title:
+            "Yemen: US strike on detention centre must be investigated as a war crime",
+
+        description:
+            "October 2025 investigation examining civilian harm and international humanitarian law.",
+
+        url:
+            "https://www.amnesty.org/en/latest/news/2025/10/yemen-us-air-strike-on-migrant-detention-centre-must-be-investigated-as-a-war-crime/"
+    }
+
+],
 
     invasions: [
 

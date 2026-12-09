@@ -53,7 +53,30 @@ const topics = [
         ]
     ]
 },
-  {id:'strikes',number:'03',title:'Strikes',color:'#a93e17',intro:'Learn about air operations overseas and their effects on civilian communities.',items:[['Somalia','Explore documented air operations and their humanitarian consequences.'],['Yemen','Examine reporting on military operations and civilian impacts.'],['Evidence','Compare sources, definitions and estimates before drawing conclusions from strike data.']]},
+  
+{
+    id: 'strikes',
+    number: '03',
+    title: 'Strikes',
+    color: '#a93e17',
+
+    intro: 'Explore the increase in U.S. air operations overseas, their effects on civilian communities, and the responsibilities associated with military service.',
+
+    items: [
+        [
+            'Somalia',
+            'According to AFRICOM figures reported by Military Times, U.S. airstrikes in Somalia increased from 10 in 2024 to 124 in 2025. By June 22, 2026, 68 strikes had been reported for that year. While AFRICOM describes these operations as efforts to counter militant groups, independent organizations such as Airwars have documented allegations of civilian harm.'
+        ],
+        [
+            'Yemen',
+            'In April 2025, U.S. airstrikes damaged the Ras Issa Port in Yemen, an important entry point for humanitarian aid. Human Rights Watch documented civilian casualties and damage to infrastructure. Amnesty International also investigated a separate strike on a migrant detention center, raising concerns about civilian protection and international humanitarian law.'
+        ],
+        [
+            'Evidence',
+            'Military reports and independent monitoring organizations provide different perspectives on air operations and civilian harm. The chart below measures reported strikes in Somalia, not civilian casualties. Differences in reporting methods, definitions, and time periods should be considered when interpreting these figures.'
+        ]
+    ]
+},
   {id:'invasions',number:'04',title:'U.S. Invasions',color:'#74368c',intro:'Explore domestic military deployments and the legal questions surrounding them.',items: [
     [
         'Los Angeles',
