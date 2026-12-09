@@ -18,10 +18,11 @@
 <script src="sources.js" defer></script>
 <script src="storytelling.js" defer></script>
 <script src="toolkit.js" defer></script>
+<script src="contract.js" defer></script>
 
 </head>
 <body>
-<header><a class="brand" href="#home">PROJECT <b>YANO</b><small>CCE 120</small></a><nav aria-label="Main navigation"><a href="#explore">Explore</a><a href="#resources">Resources</a><a href="toolkit.html">Toolkit</a><a href="#sources">Sources</a></nav></header>
+<header><a class="brand" href="#home">PROJECT <b>YANO</b><small>CCE 120</small></a><nav aria-label="Main navigation"><a href="#explore">Explore</a><a href="#resources">Resources</a><a href="toolkit.html">Toolkit</a><a href="#sources">Sources</a><a href="#before-signing">Before You Sign</a></nav></header>
 <main id="home">
 
 <section class="hero">
@@ -120,6 +121,394 @@
 <a class="topic purple" href="#invasions"><span>04 /</span><h3>U.S. Invasions</h3><p>Military deployments within U.S. communities.</p><span class="arrow">Explore →</span></a>
 </div><details class="original"><summary>View the original infographic</summary><img src="images/infographic.webp" alt="Original Project YANO infographic about deportation, seizures, strikes and U.S. invasions" loading="lazy"></details></section>
 <div id="topic-sections"></div>
+<!-- BEFORE YOU SIGN: ENLISTMENT CHECKLIST -->
+
+<section id="before-signing" class="section contract-section">
+
+    <div class="contract-heading reveal">
+
+        <p class="eyebrow">
+            BEFORE MAKING A COMMITMENT
+        </p>
+
+        <h2>Know what you're signing.</h2>
+
+        <p class="lead">
+            An informed decision starts with asking
+            the right questions.
+        </p>
+
+        <p class="contract-intro">
+            We have explored four different topics
+            associated with military service.
+            Before making a commitment, take the time
+            to understand what an enlistment agreement
+            means for you and your future.
+        </p>
+
+    </div>
+
+
+    <!-- Interactive checklist -->
+
+    <div class="contract-checklist">
+
+        <div class="contract-progress-heading">
+
+            <h3>Your personal checklist</h3>
+
+            <span id="contract-count" aria-live="polite">
+                0 of 5 reviewed
+            </span>
+
+        </div>
+
+        <div class="contract-progress"
+             id="contract-progress"
+             role="progressbar"
+             aria-label="Questions reviewed"
+             aria-valuemin="0"
+             aria-valuemax="5"
+             aria-valuenow="0">
+
+            <div id="contract-progress-fill"></div>
+
+        </div>
+
+        <p class="contract-instructions">
+            Check off each question after reviewing
+            the information and considering your answer.
+        </p>
+
+
+        <!-- Question 1 -->
+
+        <article class="contract-item">
+
+            <label class="contract-question">
+
+                <input type="checkbox"
+                       class="contract-checkbox">
+
+                <span>
+
+                    <strong>01 / Length of service</strong>
+
+                    <span>
+                        Do I understand my total military
+                        service obligation, including
+                        reserve service?
+                    </span>
+
+                </span>
+
+            </label>
+
+            <details class="contract-details">
+
+                <summary>Why does this matter?</summary>
+
+                <p>
+                    An initial military enlistment generally
+                    involves an eight-year Military Service
+                    Obligation. This does not necessarily
+                    mean eight years of active duty.
+                    The obligation may be divided between
+                    active and reserve service.
+                </p>
+
+                <p>
+                    Ask how long each portion of your
+                    commitment will last and under what
+                    circumstances it may change.
+                </p>
+
+                <a href="https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD4/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Source: DD Form 4 ↗
+                </a>
+
+            </details>
+
+        </article>
+
+
+        <!-- Question 2 -->
+
+        <article class="contract-item">
+
+            <label class="contract-question">
+
+                <input type="checkbox"
+                       class="contract-checkbox">
+
+                <span>
+
+                    <strong>02 / Written promises</strong>
+
+                    <span>
+                        Are the benefits, bonuses, and
+                        job guarantees I was offered
+                        documented in writing?
+                    </span>
+
+                </span>
+
+            </label>
+
+            <details class="contract-details">
+
+                <summary>Why does this matter?</summary>
+
+                <p>
+                    Verbal promises are not a substitute
+                    for written agreements. Review your
+                    enlistment document and its attached
+                    annexes to understand which commitments
+                    are formally documented.
+                </p>
+
+                <p>
+                    Ask for clarification about any promise
+                    that does not appear in your written
+                    agreement.
+                </p>
+
+                <a href="https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD4/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Source: DD Form 4 ↗
+                </a>
+
+            </details>
+
+        </article>
+
+
+        <!-- Question 3 -->
+
+        <article class="contract-item">
+
+            <label class="contract-question">
+
+                <input type="checkbox"
+                       class="contract-checkbox">
+
+                <span>
+
+                    <strong>
+                        03 / Assignments and responsibilities
+                    </strong>
+
+                    <span>
+                        Do I understand how my assignments
+                        and deployments may be determined?
+                    </span>
+
+                </span>
+
+            </label>
+
+            <details class="contract-details">
+
+                <summary>Why does this matter?</summary>
+
+                <p>
+                    Military service involves obligations
+                    that differ from those of civilian
+                    employment. Assignments and duties
+                    may depend on military needs,
+                    qualifications, and applicable laws.
+                </p>
+
+                <p>
+                    Consider what responsibilities you
+                    could be assigned, both overseas
+                    and within the United States.
+                </p>
+
+                <a href="#explore">
+                    Revisit the four topics ↑
+                </a>
+
+            </details>
+
+        </article>
+
+
+        <!-- Question 4 -->
+
+        <article class="contract-item">
+
+            <label class="contract-question">
+
+                <input type="checkbox"
+                       class="contract-checkbox">
+
+                <span>
+
+                    <strong>04 / Education and benefits</strong>
+
+                    <span>
+                        Do I understand the eligibility
+                        requirements for the benefits
+                        I expect to receive?
+                    </span>
+
+                </span>
+
+            </label>
+
+            <details class="contract-details">
+
+                <summary>Why does this matter?</summary>
+
+                <p>
+                    Military educational benefits and
+                    financial incentives may have
+                    eligibility requirements, service
+                    commitments, and other conditions.
+                </p>
+
+                <p>
+                    Ask what requirements must be met,
+                    when benefits become available,
+                    and what expenses they cover.
+                </p>
+
+                <a href="https://www.va.gov/education/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Explore official VA education benefits ↗
+                </a>
+
+            </details>
+
+        </article>
+
+
+        <!-- Question 5 -->
+
+        <article class="contract-item">
+
+            <label class="contract-question">
+
+                <input type="checkbox"
+                       class="contract-checkbox">
+
+                <span>
+
+                    <strong>
+                        05 / Alternative opportunities
+                    </strong>
+
+                    <span>
+                        Have I explored other ways to pursue
+                        my education, career, and personal
+                        goals?
+                    </span>
+
+                </span>
+
+            </label>
+
+            <details class="contract-details">
+
+                <summary>Why does this matter?</summary>
+
+                <p>
+                    College, apprenticeships, vocational
+                    training, financial aid, employment,
+                    and community service are among
+                    the different pathways available
+                    to young people.
+                </p>
+
+                <p>
+                    Compare these opportunities with
+                    your personal goals and circumstances
+                    before making a commitment.
+                </p>
+
+                <a href="#resources">
+                    Explore alternative opportunities ↓
+                </a>
+
+            </details>
+
+        </article>
+
+
+        <div class="contract-checklist-footer">
+
+            <p id="contract-message" aria-live="polite">
+                Take your time. You don't need to have
+                every answer today.
+            </p>
+
+            <button id="reset-contract"
+                    type="button">
+                Reset checklist
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Official enlistment document -->
+
+    <div class="contract-document">
+
+        <div>
+
+            <p class="eyebrow">
+                GO DIRECTLY TO THE SOURCE
+            </p>
+
+            <h3>Read the actual agreement.</h3>
+
+            <p>
+                DD Form 4 is the official military
+                enlistment and reenlistment document.
+                Review the agreement and its attachments
+                carefully before making a commitment.
+            </p>
+
+        </div>
+
+        <a class="contract-document-button"
+           href="https://www.esd.whs.mil/Directives/forms/dd0001_0499/DD4/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            View DD Form 4 ↗
+
+        </a>
+
+    </div>
+
+    <p class="contract-disclaimer">
+        This checklist is for educational purposes.
+        It does not determine eligibility or readiness
+        for military service and is not legal advice.
+        Individual circumstances and enlistment
+        requirements may vary.
+    </p>
+
+    <div class="contract-transition reveal">
+
+        <h3>Your future has more than one pathway.</h3>
+
+        <a href="#resources">
+            Explore your options ↓
+        </a>
+
+    </div>
+
+</section>
+<section id="resources" class="resources section">
 
 <section id="resources" class="resources section">
 

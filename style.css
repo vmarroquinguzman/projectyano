@@ -2869,3 +2869,347 @@ figure{margin:20px 0}figure img{width:100%;border-radius:8px}figcaption{font-siz
 
 }
 
+/* =================================
+   BEFORE YOU SIGN: CONTRACT SECTION
+   ================================= */
+
+.contract-section {
+    background: #202020;
+    color: #f8f5ed;
+    padding-top: 90px;
+    padding-bottom: 80px;
+}
+
+.contract-heading {
+    max-width: 850px;
+    margin-bottom: 40px;
+}
+
+.contract-section .eyebrow {
+    color: #ff8585;
+}
+
+.contract-heading h2 {
+    color: #f8f5ed;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    line-height: 1.05;
+    margin: 20px 0;
+}
+
+.contract-heading .lead {
+    color: #f8f5ed;
+}
+
+.contract-intro {
+    color: #d6d0c7;
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+
+/* =================================
+   INTERACTIVE CHECKLIST
+   ================================= */
+
+.contract-checklist {
+    background: #292929;
+    border: 1px solid #444;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.contract-progress-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.contract-progress-heading h3 {
+    color: #f8f5ed;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+#contract-count {
+    color: #d6d0c7;
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.contract-progress {
+    width: 100%;
+    height: 7px;
+    background: #494949;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#contract-progress-fill {
+    width: 0;
+    height: 100%;
+    background: #ff8585;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.contract-instructions {
+    color: #d6d0c7;
+    font-size: 0.9rem;
+    margin: 20px 0 25px;
+}
+
+
+/* Individual questions */
+
+.contract-item {
+    background: #333333;
+    border: 1px solid #494949;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 15px;
+    transition: border-color 0.25s ease;
+}
+
+.contract-item:hover {
+    border-color: #ff8585;
+}
+
+.contract-item.reviewed {
+    border-color: #ff8585;
+    background: #392e2e;
+}
+
+.contract-question {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    cursor: pointer;
+}
+
+.contract-question input {
+    width: 22px;
+    height: 22px;
+    margin: 3px 0 0;
+    flex-shrink: 0;
+    accent-color: #b91e2d;
+    cursor: pointer;
+}
+
+.contract-question strong {
+    display: block;
+    color: #f8f5ed;
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.contract-question span span {
+    display: block;
+    color: #d6d0c7;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+
+/* Expandable explanations */
+
+.contract-details {
+    margin: 15px 0 0 40px;
+}
+
+.contract-details summary {
+    color: #ffabab;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.contract-details p {
+    color: #d6d0c7;
+    font-size: 0.85rem;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.contract-details a {
+    color: #ffabab;
+    font-size: 0.8rem;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* Checklist footer */
+
+.contract-checklist-footer {
+    border-top: 1px solid #494949;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+#contract-message {
+    color: #ffabab;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+#reset-contract {
+    background: transparent;
+    border: 1px solid #777;
+    color: #f8f5ed;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+#reset-contract:hover {
+    border-color: #ff8585;
+}
+
+
+/* =================================
+   OFFICIAL ENLISTMENT DOCUMENT
+   ================================= */
+
+.contract-document {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 35px;
+
+    border-top: 1px solid #494949;
+
+    margin-top: 45px;
+    padding-top: 40px;
+}
+
+.contract-document h3 {
+    color: #f8f5ed;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.contract-document p:not(.eyebrow) {
+    color: #d6d0c7;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.contract-document-button {
+    display: inline-block;
+    background: #b91e2d;
+    color: #ffffff;
+    padding: 16px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.contract-document-button:hover {
+    background: #961723;
+}
+
+.contract-disclaimer {
+    color: #bdb6ac;
+    font-size: 0.75rem;
+    line-height: 1.7;
+    margin-top: 25px;
+}
+
+
+/* =================================
+   TRANSITION TO ALTERNATIVE RESOURCES
+   ================================= */
+
+.contract-transition {
+    text-align: center;
+    border-top: 1px solid #494949;
+    padding-top: 60px;
+    margin-top: 60px;
+}
+
+.contract-transition h3 {
+    color: #f8f5ed;
+    font-size: clamp(2rem, 4.5vw, 4rem);
+    line-height: 1.2;
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+.contract-transition a {
+    color: #ffabab;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+
+/* Keyboard accessibility */
+
+.contract-section a:focus-visible,
+.contract-section button:focus-visible,
+.contract-section input:focus-visible,
+.contract-section summary:focus-visible {
+    outline: 3px solid #ffabab;
+    outline-offset: 5px;
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 750px) {
+
+    .contract-section {
+        padding-top: 60px;
+        padding-bottom: 50px;
+    }
+
+    .contract-checklist {
+        padding: 18px;
+    }
+
+    .contract-item {
+        padding: 15px;
+    }
+
+    .contract-question {
+        gap: 12px;
+    }
+
+    .contract-details {
+        margin-left: 34px;
+    }
+
+    .contract-document {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contract-document-button {
+        justify-self: start;
+    }
+
+    .contract-transition {
+        padding-top: 40px;
+        margin-top: 40px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #contract-progress-fill,
+    .contract-item {
+        transition: none;
+    }
+
+}
+
+
