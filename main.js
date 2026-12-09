@@ -60,23 +60,28 @@ const topics = [
     title: 'Strikes',
     color: '#a93e17',
 
-    intro: 'Explore the increase in U.S. air operations overseas, their effects on civilian communities, and the responsibilities associated with military service.',
+    intro: 'Explore U.S. military operations overseas and their effects on civilian communities.',
 
     items: [
+
         [
             'Somalia',
-            'According to AFRICOM figures reported by Military Times, U.S. airstrikes in Somalia increased from 10 in 2024 to 124 in 2025. By June 22, 2026, 68 strikes had been reported for that year. While AFRICOM describes these operations as efforts to counter militant groups, independent organizations such as Airwars have documented allegations of civilian harm.'
+            'Reported U.S. airstrikes in Somalia increased substantially between 2024 and 2025. Explore the annual and cumulative totals below.'
         ],
+
         [
             'Yemen',
-            'In April 2025, U.S. airstrikes damaged the Ras Issa Port in Yemen, an important entry point for humanitarian aid. Human Rights Watch documented civilian casualties and damage to infrastructure. Amnesty International also investigated a separate strike on a migrant detention center, raising concerns about civilian protection and international humanitarian law.'
+            'The Yemen Data Project documented 339 U.S. strikes during Operation Rough Rider between March 15 and May 6, 2025. Explore the reported scale of this military campaign below.'
         ],
+
         [
             'Evidence',
-            'Military reports and independent monitoring organizations provide different perspectives on air operations and civilian harm. The chart below measures reported strikes in Somalia, not civilian casualties. Differences in reporting methods, definitions, and time periods should be considered when interpreting these figures.'
+            'Understanding military operations requires examining both official military reports and independent investigations, while recognizing the limitations of each dataset.'
         ]
+
     ]
 },
+
   {id:'invasions',number:'04',title:'U.S. Invasions',color:'#74368c',intro:'Explore domestic military deployments and the legal questions surrounding them.',items: [
     [
         'Los Angeles',

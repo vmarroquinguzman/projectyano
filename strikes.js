@@ -203,7 +203,6 @@ humanImpact.innerHTML = `
 
 container.after(humanImpact);
 
-
 // =================================
 // KEY TAKEAWAY
 // =================================
@@ -452,3 +451,254 @@ humanImpact.after(takeaway);
 }
 
 createStrikesChart();
+
+// =================================
+// COUNTRY-SPECIFIC STRIKES CONTENT
+// =================================
+
+function initializeStrikeCountries() {
+
+    const section = document.querySelector("#strikes");
+
+    if (!section) return;
+
+    const interactive = section.querySelector(".interactive");
+    const somaliaChart = section.querySelector("#strikes-chart");
+    const buttons = section.querySelectorAll(".tabs button");
+
+    if (!interactive || !somaliaChart) return;
+
+
+    // Create Yemen visualization
+
+    const yemenChart = document.createElement("div");
+
+    yemenChart.id = "yemen-chart";
+    yemenChart.hidden = true;
+
+    yemenChart.innerHTML = `
+
+        <h3>U.S. Military Strikes in Yemen</h3>
+
+        <div class="yemen-stats">
+
+            <div class="yemen-stat">
+
+                <strong>339</strong>
+
+                <span>Documented U.S. strikes</span>
+
+            </div>
+
+            <div class="yemen-stat">
+
+                <strong>53</strong>
+
+                <span>Days of operations</span>
+
+            </div>
+
+        </div>
+
+        <p>
+            Operation Rough Rider took place between
+            March 15 and May 6, 2025.
+        </p>
+
+        <div id="yemen-vis"></div>
+
+        <p class="chart-source">
+
+            This figure represents documented U.S.
+            strikes during a specific campaign,
+            not an annual total. The dataset includes
+            air and naval strikes.
+
+            <br><br>
+
+            Source:
+
+            <a href="https://yemendataproject.org/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Yemen Data Project ↗
+
+            </a>
+
+        </p>
+
+    `;
+
+    somaliaChart.after(yemenChart);
+
+
+    // Create Evidence panel
+
+    const evidencePanel = document.createElement("div");
+
+    evidencePanel.id = "strikes-evidence";
+    evidencePanel.hidden = true;
+
+    evidencePanel.innerHTML = `
+
+        <h3>Understanding the evidence</h3>
+
+        <p>
+            Different organizations use different
+            definitions and methods when documenting
+            military operations.
+        </p>
+
+        <div class="evidence-item">
+
+            <h4>Military reporting</h4>
+
+            <p>
+                Official military reports provide
+                information on reported operations
+                and their stated objectives.
+            </p>
+
+            <a href="https://www.africom.mil/what-we-do/strikes"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Explore AFRICOM reporting ↗
+
+            </a>
+
+        </div>
+
+        <div class="evidence-item">
+
+            <h4>Independent monitoring</h4>
+
+            <p>
+                Independent organizations document
+                military operations and investigate
+                allegations of civilian harm.
+            </p>
+
+            <a href="https://airwars.org/conflicts/us-forces-in-yemen/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Explore Airwars reporting ↗
+
+            </a>
+
+        </div>
+
+        <div class="evidence-item">
+
+            <h4>Data limitations</h4>
+
+            <p>
+                The Somalia and Yemen datasets cover
+                different time periods and use different
+                reporting methods. Their totals should
+                not be directly compared.
+            </p>
+
+        </div>
+
+    `;
+
+    yemenChart.after(evidencePanel);
+
+
+    // Draw Yemen graph
+
+    function drawYemenChart() {
+
+        const graph = d3.select("#yemen-vis");
+
+        graph.selectAll("*").remove();
+
+        const width = 600;
+        const height = 180;
+
+        const svg = graph.append("svg")
+            .attr("viewBox", `0 0 ${width} ${height}`)
+            .attr("role", "img")
+            .attr(
+                "aria-label",
+                "339 documented U.S. strikes in Yemen during Operation Rough Rider"
+            );
+
+        const x = d3.scaleLinear()
+            .domain([0, 350])
+            .range([30, 550]);
+
+        svg.append("text")
+            .attr("x", 30)
+            .attr("y", 25)
+            .attr("fill", "#625e58")
+            .attr("font-size", 14)
+            .text("Documented U.S. strikes");
+
+        svg.append("rect")
+            .attr("x", x(0))
+            .attr("y", 45)
+            .attr("height", 55)
+            .attr("width", 0)
+            .attr("rx", 5)
+            .attr("fill", "#a93e17")
+            .transition()
+            .duration(700)
+            .attr("width", x(339) - x(0));
+
+        svg.append("text")
+            .attr("x", x(339) - 10)
+            .attr("y", 78)
+            .attr("text-anchor", "end")
+            .attr("fill", "#ffffff")
+            .attr("font-size", 18)
+            .attr("font-weight", 700)
+            .attr("opacity", 0)
+            .text("339")
+            .transition()
+            .delay(700)
+            .attr("opacity", 1);
+
+        svg.append("g")
+            .attr("transform", "translate(0,115)")
+            .call(
+                d3.axisBottom(x)
+                    .tickValues([0, 100, 200, 300])
+            );
+
+    }
+
+
+    // Connect the existing tabs to their visualizations
+
+    function selectCountry(index) {
+
+        somaliaChart.hidden = index !== 0;
+        yemenChart.hidden = index !== 1;
+        evidencePanel.hidden = index !== 2;
+
+        if (index === 1) {
+            drawYemenChart();
+        }
+
+    }
+
+    buttons.forEach((button, index) => {
+
+        button.addEventListener("click", () => {
+            selectCountry(index);
+        });
+
+    });
+
+    // Show Somalia by default
+
+    selectCountry(0);
+
+}
+
+initializeStrikeCountries();
+

@@ -208,7 +208,30 @@ strikes: [
 
         url:
             "https://www.amnesty.org/en/latest/news/2025/10/yemen-us-air-strike-on-migrant-detention-centre-must-be-investigated-as-a-war-crime/"
-    }
+    },
+    {
+    organization: "Yemen Data Project",
+
+    title: "Operation Rough Rider Dataset",
+
+    description:
+        "Independent documentation of U.S. military strikes in Yemen between March 15 and May 6, 2025.",
+
+    url:
+        "https://yemendataproject.org/data/"
+},
+
+{
+    organization: "Airwars",
+
+    title: "U.S. Forces in Yemen",
+
+    description:
+        "Independent monitoring of allegations of civilian harm associated with U.S. military operations in Yemen.",
+
+    url:
+        "https://airwars.org/conflicts/us-forces-in-yemen/"
+},
 
 ],
 

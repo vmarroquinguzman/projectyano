@@ -2756,3 +2756,116 @@ figure{margin:20px 0}figure img{width:100%;border-radius:8px}figcaption{font-siz
 
 }
 
+/* =================================
+   STRIKES: COUNTRY VISUALIZATIONS
+   ================================= */
+
+#strikes-chart[hidden],
+#yemen-chart[hidden],
+#strikes-evidence[hidden] {
+    display: none !important;
+}
+
+#yemen-chart,
+#strikes-evidence {
+    background: #ffffff;
+    border: 1px solid #e5d3c4;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+#yemen-chart h3,
+#strikes-evidence h3 {
+    color: #202020;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.yemen-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.yemen-stat {
+    background: #f3e2d7;
+    border: 1px solid #e5d3c4;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.yemen-stat strong {
+    display: block;
+    color: #a93e17;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.yemen-stat span {
+    display: block;
+    color: #625e58;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+#yemen-vis {
+    width: 100%;
+    margin: 20px 0;
+}
+
+#yemen-vis svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Evidence panel */
+
+.evidence-item {
+    border-left: 3px solid #a93e17;
+    background: #faf4ee;
+    padding: 18px;
+    margin: 18px 0;
+    border-radius: 0 8px 8px 0;
+}
+
+.evidence-item h4 {
+    color: #a93e17;
+    font-size: 1rem;
+    margin: 0 0 10px;
+}
+
+.evidence-item p {
+    color: #625e58;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.evidence-item a {
+    color: #a93e17;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+
+    #yemen-chart,
+    #strikes-evidence {
+        padding: 16px;
+    }
+
+    .yemen-stats {
+        gap: 10px;
+    }
+
+    .yemen-stat {
+        padding: 12px;
+    }
+
+}
+
